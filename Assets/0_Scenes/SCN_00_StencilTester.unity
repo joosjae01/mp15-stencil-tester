@@ -247,6 +247,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCutout
   _target: {fileID: 123222561}
+  _camera: {fileID: 1583830726}
 --- !u!1 &448148074
 GameObject:
   m_ObjectHideFlags: 0
